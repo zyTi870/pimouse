@@ -58,6 +58,7 @@ python3 -m pip install --user --upgrade pip setuptools wheel
 python3 -m pip install --user --upgrade numpy opencv-python-headless --prefer-binary
 python3 -m pip install --user --upgrade Adafruit_DHT --prefer-binary
 python3 -m pip install --user --upgrade adafruit-blinka adafruit-circuitpython-dht --prefer-binary
+python3 -m pip install --user --upgrade smbus2 --prefer-binary
 python3 -c 'import cv2, numpy; print("cv2", cv2.__version__, "numpy", numpy.__version__)'
 sudo mv /home/$PiUser/pimouse.service /etc/systemd/system/pimouse.service
 sudo systemctl daemon-reload

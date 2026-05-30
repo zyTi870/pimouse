@@ -3,4 +3,4 @@ opencv-python-headless
 adafruit-blinka
 adafruit-circuitpython-dht
 Adafruit_DHT
-
+smbus2
